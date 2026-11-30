@@ -1,6 +1,13 @@
 ## Deploy to Build with template
-[![Deploy to Build with template](https://build.io/deploy-to-build-button.svg)](http://localhost:3000/deploy?template=yuudev14/portfolio)
+[![Deploy to Build with template](https://build.io/deploy-to-build-button.svg)](https://app.build.io/deploy?template=yuudev14/portfolio)
 ## Deploy to Build without template
+[![Deploy to Build without template](https://build.io/deploy-to-build-button.svg)](https://app.build.io/deploy)
+
+
+
+## Deploy to Build with template local
+[![Deploy to Build with template](https://build.io/deploy-to-build-button.svg)](http://localhost:3000/deploy?template=yuudev14/portfolio)
+## Deploy to Build without template local
 [![Deploy to Build without template](https://build.io/deploy-to-build-button.svg)](http://localhost:3000/deploy)
 
 
